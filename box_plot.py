@@ -4,12 +4,12 @@ import matplotlib.pyplot as plt
 # 1. Sample with a few outliers
 data = [12, 15, 18, 20, 22, 24, 25, 28, 30, 32, 35, 38, 40, 65, 72]
 
-# 2. Basic Stats & Outlier Calculation
 mean_val = np.mean(data)
 median_val = np.median(data)
 q1, q3 = np.percentile(data, [25, 75])
 iqr = q3 - q1
 
+#Calculating lower and upper whiskers/fences 
 lower_fence = q1 - 1.5 * iqr
 upper_fence = q3 + 1.5 * iqr
 outliers = [x for x in data if x < lower_fence or x > upper_fence]
