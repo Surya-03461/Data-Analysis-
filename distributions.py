@@ -37,4 +37,4 @@ plt.title("CLT: Means of 1000 Samples (n=40)")
 plt.xlabel("Sample Mean")
 
 plt.tight_layout()
-plt.show()
+plt.show() 

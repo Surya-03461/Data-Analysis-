@@ -9,7 +9,7 @@ t_stat, p_val = stats.ttest_ind(control_group, variant_group)
 print(f"T-test -> t-stat: {t_stat:.3f}, p-value: {p_val:.5f}")
 print("Decision:", "Reject H0 (Significant difference)" if p_val < 0.05 else "Fail to reject H0")
 
-# 2. Chi-Square Goodness-of-Fit Test
+# 2. Chi-Square Goodness-of-Fit Test 
 observed = [60, 45, 40, 55]
 expected = [50, 50, 50, 50] 
 chi2_stat, chi2_p = stats.chisquare(f_obs=observed, f_exp=expected)
