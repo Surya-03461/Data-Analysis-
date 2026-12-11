@@ -11,7 +11,7 @@ print("Decision:", "Reject H0 (Significant difference)" if p_val < 0.05 else "Fa
 
 # 2. Chi-Square Goodness-of-Fit Test
 observed = [60, 45, 40, 55]
-expected = [50, 50, 50, 50]
+expected = [50, 50, 50, 50] 
 chi2_stat, chi2_p = stats.chisquare(f_obs=observed, f_exp=expected)
 print(f"\nChi-Square -> chi2: {chi2_stat:.3f}, p-value: {chi2_p:.4f}")
 
