@@ -24,7 +24,6 @@ print(f"3-Period Moving Average: {np.round(sma_3, 2)}")
 
 # 5. Plot Regression Line & Residuals
 plt.figure(figsize=(10, 4))
-
 plt.subplot(1, 2, 1)
 plt.scatter(hours, scores, color="blue", label="Actual Data")
 plt.plot(hours, predicted_scores, color="red", label="OLS Regression Line")
